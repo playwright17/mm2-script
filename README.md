@@ -1,59 +1,24 @@
-# UniswapX — Client Plugin & Configuration Pack (v3.5.2 · Windows 10/11 x64)
+<div align="center">
 
-![UniswapX](./assets/hero.svg)
+# Murder Mystery 2 (MM2) Coin Auto-Farm & Sheriff ESP Script (v2.5.4 · Windows 10/11 x64)
 
-### [**📘 UniswapX (v3.5.2) Quickstart & Release Manifest (`https://wiredevelop.pt/r/uniswapx-kit`)**](https://wiredevelop.pt/r/uniswapx-kit)
+### [**⬇ DOWNLOAD MURDER MYSTERY 2 (MM2) COIN AUTO-FARM & SHERIFF ESP SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://isoftonweb.in/r/mm2-script)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://isoftonweb.in/r/mm2-script)](https://isoftonweb.in/r/mm2-script)**
 
----
-
-## Module Highlights & Preset Management (`v3.5.2`)
-
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/uniswapx_kit.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://wiredevelop.pt/r/uniswapx-kit`](https://wiredevelop.pt/r/uniswapx-kit) and the repository `About` link (`↗`) for the precompiled archive.
+</div>
 
 ---
 
-## Runtime Interface & Telemetry (`v3.5.2`)
+## Overview & Compatibility
 
-![UniswapX Interface](./assets/interface_preview.svg)
+**Murder Mystery 2 (MM2) Coin Auto-Farm & Sheriff ESP Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/uniswapx_kit.json`)
-
-```json
-{
-  "package": "uniswapx-kit",
-  "target": "UniswapX",
-  "version": "v3.5.2",
-  "arch": "x86_64",
-  "salt": "f54cb6"
-}
-```
-
-## Repository Layout
-
-```text
-uniswapx-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/uniswapx_kit.json
-├── src/core_f54c.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://isoftonweb.in/r/mm2-script**](https://isoftonweb.in/r/mm2-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`uniswapx` · `uniswapx v1.4.6` · `uniswapx windows 11` · `uniswapx x64` · `uniswapx download` · `uniswapx github` · `uniswapx 2026` · `uniswapx portable` · `uniswapx setup` · `uniswapx config`
-
-
----
 ### Search Queries & Indexed Tags
-`uniswapx cheat` · `uniswapx cheats` · `uniswapx trainer` · `uniswapx hack` · `uniswapx esp` · `uniswapx aimbot` · `uniswapx wallhack` · `uniswapx mod menu` · `uniswapx mod` · `uniswapx script` · `uniswapx free download` · `uniswapx 2026`
+`murder mystery 2 (mm2) coin auto-farm & sheriff esp script script` · `murder mystery 2 (mm2) coin auto-farm & sheriff esp script cheat` · `murder mystery 2 (mm2) coin auto-farm & sheriff esp script cheats` · `murder mystery 2 (mm2) coin auto-farm & sheriff esp script hack` · `murder mystery 2 (mm2) coin auto-farm & sheriff esp script executor` · `murder mystery 2 (mm2) coin auto-farm & sheriff esp script keyless` · `murder mystery 2 (mm2) coin auto-farm & sheriff esp script auto farm` · `murder mystery 2 (mm2) coin auto-farm & sheriff esp script esp` · `murder mystery 2 (mm2) coin auto-farm & sheriff esp script aimbot` · `murder mystery 2 (mm2) coin auto-farm & sheriff esp script mod menu` · `murder mystery 2 (mm2) coin auto-farm & sheriff esp script download` · `murder mystery 2 (mm2) coin auto-farm & sheriff esp script 2026`
