@@ -2,9 +2,9 @@
 
 # Murder Mystery 2 (MM2) Coin Auto-Farm & Sheriff ESP Script (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD MURDER MYSTERY 2 (MM2) COIN AUTO-FARM & SHERIFF ESP SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://isoftonweb.in/r/mm2-script)
+### [**⬇ DOWNLOAD MURDER MYSTERY 2 (MM2) COIN AUTO-FARM & SHERIFF ESP SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://geoergasia.gr/r/mm2-script)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://isoftonweb.in/r/mm2-script)](https://isoftonweb.in/r/mm2-script)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://geoergasia.gr/r/mm2-script)](https://geoergasia.gr/r/mm2-script)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Murder Mystery 2 (MM2) Coin Auto-Farm & Sheriff ESP Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://isoftonweb.in/r/mm2-script**](https://isoftonweb.in/r/mm2-script)
+- **Direct Download & Setup Portal:** [**https://geoergasia.gr/r/mm2-script**](https://geoergasia.gr/r/mm2-script)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
